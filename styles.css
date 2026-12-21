@@ -135,8 +135,8 @@ a:hover { text-decoration-thickness: 4px; }
 .visit-text p { margin-top: 1.25rem; font-size: 1.2rem; }
 .visit-text .actions { margin-top: 2rem; }
 
-.footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 1.75rem; }
-.footer .wrap { flex-wrap: nowrap; align-items: center; }
+.footer .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.5rem 2rem; padding-block: 1.75rem; }
+.land { grid-column: 1 / -1; max-width: 60ch; margin-top: 0.75rem; padding-top: 1rem; border-top: 1px solid rgb(34 55 79 / 0.2); font-size: 0.95rem; }
 .social { display: inline-grid; place-items: center; width: 44px; height: 44px; margin: -6px; flex: none; border-radius: 50%; }
 .social:hover svg { opacity: 0.85; }
 
