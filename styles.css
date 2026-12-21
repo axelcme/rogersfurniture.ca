@@ -125,6 +125,7 @@ a:hover { text-decoration-thickness: 4px; }
 .quotes { display: grid; gap: 2.5rem clamp(2rem, 5vw, 4rem); margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
 .quote { margin: 0; padding-top: 1.25rem; border-top: 3px solid var(--blue); }
 .quote blockquote { margin: 0; color: var(--red); font: 400 clamp(1.5rem, 1.25rem + 1vw, 2rem)/1.2 var(--display); }
+.quote-long blockquote { font-size: clamp(1.3rem, 1.1rem + 0.9vw, 1.9rem); line-height: 1.25; }
 .quote figcaption { margin-top: 1rem; font-weight: 600; }
 .all-reviews { margin-top: 2rem; font-weight: 700; }
 
@@ -143,7 +144,8 @@ a:hover { text-decoration-thickness: 4px; }
 }
 
 @media (min-width: 60rem) {
-  .quotes { grid-template-columns: repeat(3, 1fr); }
+  .quotes { grid-template-columns: 3fr 2fr; }
+  .quote-long { grid-column: 1; grid-row: 1 / span 2; }
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .hero-text { align-self: center; padding-left: max(var(--gutter), calc((100vw - 84rem) / 2 + var(--gutter))); }
   .hero h1 { font-size: clamp(2.4rem, 0.4rem + 3.7vw, 3.6rem); }
