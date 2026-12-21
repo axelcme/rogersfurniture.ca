@@ -115,10 +115,10 @@ a:hover { text-decoration-thickness: 4px; }
 .swatches li:nth-child(6) { --cloth: #96422f; }
 
 .stock { padding-top: 0; }
-.carry { display: grid; gap: 2rem clamp(2rem, 6vw, 6rem); align-items: start; }
-.carry p { margin-top: 1.25rem; }
-.carry li { padding-block: 0.8rem; border-top: 3px solid var(--blue); font: 400 clamp(1.35rem, 1.15rem + 0.9vw, 1.9rem)/1.25 var(--display); }
-.carry li:last-child { border-bottom: 3px solid var(--blue); }
+.known-intro { margin-top: 1.25rem; }
+.specialties { display: grid; gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
+.specialty { padding-top: 1.25rem; border-top: 3px solid var(--blue); }
+.specialty p { margin-top: 0.6rem; }
 
 .visit { background: var(--blue); color: #fff; }
 .visit img { width: 100%; height: 100%; min-height: 15rem; object-fit: cover; object-position: 62% 50%; }
@@ -130,7 +130,7 @@ a:hover { text-decoration-thickness: 4px; }
 
 @media (min-width: 48rem) {
   .ways { grid-template-columns: 1fr 1fr; }
-  .carry { grid-template-columns: 1fr 1fr; }
+  .specialties { grid-template-columns: 1fr 1fr; }
   .visit { display: grid; grid-template-columns: 3fr 2fr; }
 }
 
