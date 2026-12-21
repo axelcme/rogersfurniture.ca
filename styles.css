@@ -144,8 +144,9 @@ a:hover { text-decoration-thickness: 4px; }
 }
 
 @media (min-width: 60rem) {
-  .quotes { grid-template-columns: 3fr 2fr; }
-  .quote-long { grid-column: 1; grid-row: 1 / span 2; }
+  .quotes { grid-template-columns: 3fr 2fr; grid-auto-flow: dense; }
+  .quote-long { grid-column: 1; }
+  .quote:not(.quote-long) { grid-column: 2; }
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .hero-text { align-self: center; padding-left: max(var(--gutter), calc((100vw - 84rem) / 2 + var(--gutter))); }
   .hero h1 { font-size: clamp(2.4rem, 0.4rem + 3.7vw, 3.6rem); }
