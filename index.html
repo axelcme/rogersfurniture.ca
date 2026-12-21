@@ -59,7 +59,7 @@
         <h1><span>Warehouse prices.</span> <span>Showroom quality.</span> <span>Small-town service.</span></h1>
         <p>A warehouse full of furniture and mattresses in Duncan.</p>
         <div class="actions">
-          <a class="button button-yellow" href="https://www.google.com/maps/search/?api=1&amp;query=Rogers+Furniture+and+Mattress+5301+Chaster+Rd+Duncan+BC">Get directions</a>
+          <a class="button button-yellow directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roger%27s+Furniture+%26+Mattress%2C+5301+Chaster+Rd%2C+Duncan%2C+BC+V9L+5J2">Get directions</a>
           <a class="button" href="tel:+12505978760">Call the store</a>
         </div>
       </div>
@@ -130,7 +130,7 @@
         <p>Monday to Saturday, 10 to 5<br>Sunday, 12 to 4</p>
         <p><a href="tel:+12505978760">(250) 597-8760</a><br><a href="mailto:roger@rogersfurniture.ca">roger@rogersfurniture.ca</a></p>
         <div class="actions">
-          <a class="button button-yellow" href="https://www.google.com/maps/search/?api=1&amp;query=Rogers+Furniture+and+Mattress+5301+Chaster+Rd+Duncan+BC">Get directions</a>
+          <a class="button button-yellow directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roger%27s+Furniture+%26+Mattress%2C+5301+Chaster+Rd%2C+Duncan%2C+BC+V9L+5J2">Get directions</a>
         </div>
       </div>
     </section>
@@ -142,5 +142,15 @@
       <a href="https://www.facebook.com/rogersfurnituremattress/">Facebook</a>
     </div>
   </footer>
+  <script>
+    // iPhones and iPads open directions in Apple Maps. Everything else uses the Google Maps link above.
+    const ua = navigator.userAgent;
+    const iPadAsMac = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+    if (!/Android/.test(ua) && (/iPhone|iPad|iPod/.test(ua) || iPadAsMac)) {
+      for (const link of document.querySelectorAll("a.directions")) {
+        link.href = "https://maps.apple.com/?daddr=5301+Chaster+Rd,+Duncan,+BC+V9L+5J2";
+      }
+    }
+  </script>
 </body>
 </html>
