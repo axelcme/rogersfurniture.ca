@@ -115,7 +115,7 @@ a:hover { text-decoration-thickness: 4px; }
 .swatches li:nth-child(6) { --cloth: #96422f; }
 
 .stock { padding-top: 0; }
-.known-intro { margin-top: 1.25rem; }
+.also-find { margin-top: clamp(2rem, 1rem + 3vw, 3rem); font-weight: 600; }
 .specialties { display: grid; gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
 .specialty { padding-top: 1.25rem; border-top: 3px solid var(--blue); }
 .specialty p { margin-top: 0.6rem; }
