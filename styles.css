@@ -122,13 +122,10 @@ a:hover { text-decoration-thickness: 4px; }
 
 .reviews { background: var(--tan); }
 .rating { margin-top: 0.75rem; font-weight: 600; }
-.reviews-grid { display: grid; gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
-.quote { margin: 0; }
-.quote blockquote { margin: 0; color: var(--red); font: 400 clamp(2rem, 1.3rem + 3vw, 3.6rem)/1.1 var(--display); text-wrap: balance; }
+.quotes { display: grid; gap: 2.5rem clamp(2rem, 5vw, 4rem); margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
+.quote { margin: 0; padding-top: 1.25rem; border-top: 3px solid var(--blue); }
+.quote blockquote { margin: 0; color: var(--red); font: 400 clamp(1.5rem, 1.25rem + 1vw, 2rem)/1.2 var(--display); }
 .quote figcaption { margin-top: 1rem; font-weight: 600; }
-.themes li { padding-block: 1rem; border-top: 3px solid var(--blue); }
-.themes li:last-child { border-bottom: 3px solid var(--blue); }
-.themes strong { display: block; font: 400 1.4rem/1.25 var(--display); }
 .all-reviews { margin-top: 2rem; font-weight: 700; }
 
 .visit { background: var(--blue); color: #fff; }
@@ -142,11 +139,11 @@ a:hover { text-decoration-thickness: 4px; }
 @media (min-width: 48rem) {
   .ways { grid-template-columns: 1fr 1fr; }
   .specialties { grid-template-columns: 1fr 1fr; }
-  .reviews-grid { grid-template-columns: 2fr 3fr; }
   .visit { display: grid; grid-template-columns: 3fr 2fr; }
 }
 
 @media (min-width: 60rem) {
+  .quotes { grid-template-columns: repeat(3, 1fr); }
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .hero-text { align-self: center; padding-left: max(var(--gutter), calc((100vw - 84rem) / 2 + var(--gutter))); }
   .hero h1 { font-size: clamp(2.4rem, 0.4rem + 3.7vw, 3.6rem); }
