@@ -127,9 +127,11 @@ a:hover { text-decoration-thickness: 4px; }
 /* Placeholders for Roger's photos and facts: remove the class once filled in */
 .todo { outline: 2px dashed var(--red); outline-offset: 2px; color: var(--red); font-style: italic; }
 .specialty-facts .todo { outline: none; }
-/* Placeholders are hidden for now. Delete this rule to show them again. */
+/* Placeholders and the specialty call buttons are hidden for now. Delete these four rules to show them again. */
 .todo { display: none; }
 .specialty-facts:not(:has(li:not(.todo))) { display: none; }
+.specialty .button { display: none; }
+.specialty p { margin-bottom: 0; }
 
 .reviews { background: var(--tan); }
 .rating { margin-top: 0.75rem; font-weight: 600; }
