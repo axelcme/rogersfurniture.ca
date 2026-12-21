@@ -120,6 +120,17 @@ a:hover { text-decoration-thickness: 4px; }
 .specialty { padding-top: 1.25rem; border-top: 3px solid var(--blue); }
 .specialty p { margin-top: 0.6rem; }
 
+.reviews { background: var(--tan); }
+.rating { margin-top: 0.75rem; font-weight: 600; }
+.reviews-grid { display: grid; gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
+.quote { margin: 0; }
+.quote blockquote { margin: 0; color: var(--red); font: 400 clamp(2rem, 1.3rem + 3vw, 3.6rem)/1.1 var(--display); text-wrap: balance; }
+.quote figcaption { margin-top: 1rem; font-weight: 600; }
+.themes li { padding-block: 1rem; border-top: 3px solid var(--blue); }
+.themes li:last-child { border-bottom: 3px solid var(--blue); }
+.themes strong { display: block; font: 400 1.4rem/1.25 var(--display); }
+.all-reviews { margin-top: 2rem; font-weight: 700; }
+
 .visit { background: var(--blue); color: #fff; }
 .visit img { width: 100%; height: 100%; min-height: 15rem; object-fit: cover; object-position: 62% 50%; }
 .visit-text { padding: var(--section) var(--gutter); }
@@ -131,6 +142,7 @@ a:hover { text-decoration-thickness: 4px; }
 @media (min-width: 48rem) {
   .ways { grid-template-columns: 1fr 1fr; }
   .specialties { grid-template-columns: 1fr 1fr; }
+  .reviews-grid { grid-template-columns: 2fr 3fr; }
   .visit { display: grid; grid-template-columns: 3fr 2fr; }
 }
 
