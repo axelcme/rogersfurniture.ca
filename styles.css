@@ -136,6 +136,9 @@ a:hover { text-decoration-thickness: 4px; }
 .visit-text .actions { margin-top: 2rem; }
 
 .footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 1.75rem; }
+.footer .wrap { flex-wrap: nowrap; align-items: center; }
+.social { display: inline-grid; place-items: center; width: 44px; height: 44px; margin: -6px; flex: none; border-radius: 50%; }
+.social:hover svg { opacity: 0.85; }
 
 @media (min-width: 48rem) {
   .ways { grid-template-columns: 1fr 1fr; }
