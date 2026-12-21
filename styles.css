@@ -118,7 +118,15 @@ a:hover { text-decoration-thickness: 4px; }
 .also-find { margin-top: clamp(2rem, 1rem + 3vw, 3rem); font-weight: 600; }
 .specialties { display: grid; gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: clamp(2rem, 1rem + 4vw, 4rem); }
 .specialty { padding-top: 1.25rem; border-top: 3px solid var(--blue); }
+.specialty { display: flex; flex-direction: column; align-items: flex-start; }
 .specialty p { margin-top: 0.6rem; }
+.specialty-photo { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; margin-bottom: 1.25rem; padding: 1.5rem; background: var(--tan); text-align: center; }
+.specialty-facts { margin-block: 1rem 1.5rem; }
+.specialty-facts li { padding-block: 0.35rem; font-weight: 600; }
+.specialty .button { margin-top: auto; }
+/* Placeholders for Roger's photos and facts: remove the class once filled in */
+.todo { outline: 2px dashed var(--red); outline-offset: 2px; color: var(--red); font-style: italic; }
+.specialty-facts .todo { outline: none; }
 
 .reviews { background: var(--tan); }
 .rating { margin-top: 0.75rem; font-weight: 600; }
