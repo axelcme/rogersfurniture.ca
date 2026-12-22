@@ -86,14 +86,6 @@ a:hover { text-decoration-thickness: 4px; }
 .hero p { margin-block: 1.25rem 1.75rem; font-size: 1.25rem; line-height: 1.45; }
 .hero-photo { width: 100%; height: clamp(16rem, 62vw, 34rem); object-fit: cover; object-position: 40% 100%; }
 
-/* Specialty tiles under the headline */
-.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; border-block: 3px solid #fff; }
-.tile { display: flex; flex-direction: column; background: var(--yellow); text-align: center; text-decoration: none; }
-.tile:hover { background: #fff; }
-.tile:focus-visible { outline-offset: -6px; outline-color: var(--blue); box-shadow: none; }
-.tile-photo { width: 100%; height: 8rem; object-fit: cover; }
-.tile-name { margin-block: auto; padding: 1.4rem 0.5rem; font: 400 1.25rem/1.2 var(--display); }
-
 .facts { background: var(--blue); color: #fff; }
 .facts .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.35rem 3rem; padding-block: 1.25rem; font-weight: 600; }
 
@@ -162,8 +154,6 @@ a:hover { text-decoration-thickness: 4px; }
 .social:hover svg { opacity: 0.85; }
 
 @media (min-width: 48rem) {
-  .tiles { grid-template-columns: repeat(4, 1fr); }
-  .tile-name { font-size: 1.4rem; }
   .ways { grid-template-columns: 1fr 1fr; }
   .specialties { grid-template-columns: 1fr 1fr; }
   .visit { display: grid; grid-template-columns: 3fr 2fr; }
