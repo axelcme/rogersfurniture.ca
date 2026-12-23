@@ -31,7 +31,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&amp;family=Suez+One&amp;display=swap"
     />
-    <link rel="stylesheet" href="styles.css?v=2026-12-24g" />
+    <link rel="stylesheet" href="styles.css?v=2026-12-24h" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -101,7 +101,12 @@
           <h1>Furniture that fits&nbsp;you.</h1>
           <div class="find">
             <p>
-              503-5301 Chaster Rd, Duncan<br />Monday to Saturday, 10 to 5<br />Closed Sunday
+              <a class="where directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Roger%27s+Furniture+%26+Mattress%2C+5301+Chaster+Rd%2C+Duncan%2C+BC+V9L+5J2" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 32" width="24" height="32" aria-hidden="true" focusable="false">
+                  <path fill="currentcolor" fill-rule="evenodd" d="M12 0C5.400 0 0 5.300 0 11.900 0 20.600 12 32 12 32s12-11.400 12-20.100C24 5.300 18.600 0 12 0Zm0 16.800a4.800 4.800 0 1 1 0-9.600 4.800 4.800 0 0 1 0 9.600Z" />
+                </svg>
+                <span class="where-text"><span>Chaster Rd, Duncan.</span> <span>Monday to Saturday, 10 to&nbsp;5.</span></span>
+              </a>
             </p>
             <div class="actions">
               <a
@@ -264,6 +269,7 @@
         for (const link of document.querySelectorAll("a.directions")) {
           link.href =
             "https://maps.apple.com/?daddr=5301+Chaster+Rd,+Duncan,+BC+V9L+5J2";
+          link.removeAttribute("target");
         }
       }
     </script>
