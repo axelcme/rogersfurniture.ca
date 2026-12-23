@@ -94,7 +94,12 @@ a:hover { text-decoration-thickness: 4px; }
   font-size: min(12.4vw, 3.4rem);
   line-height: 1.02;
 }
-.find p { margin-bottom: 1.1rem; font-size: clamp(1.1rem, 5.5vw, 1.35rem); line-height: 1.5; white-space: nowrap; }
+.find p { margin-bottom: 1.1rem; font-size: clamp(1.1rem, 5.5vw, 1.35rem); line-height: 1.5; }
+.where { display: inline-flex; align-items: center; gap: 0.75rem; min-height: 3rem; text-decoration: none; }
+.where-text span:first-child { text-decoration: underline; text-decoration-thickness: 2px; }
+.where:hover .where-text span:first-child { text-decoration-thickness: 4px; }
+.where svg { flex: none; color: var(--red); }
+.where-text span { display: inline-block; white-space: nowrap; }
 .find .button { flex: 1 0 auto; border-color: var(--blue); text-align: center; }
 .find .button-yellow { border-color: var(--yellow); }
 .find .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
@@ -171,7 +176,8 @@ a:hover { text-decoration-thickness: 4px; }
   .phone { font-size: 1.4rem; }
   .hero > img { height: clamp(20rem, min(34vw, 48vh), 34rem); object-position: 30% 40%; }
   .hero h1 { margin-top: -5rem; font-size: 3.5rem; }
-  .find p { font-size: 1.2rem; }
+  .find { column-gap: 1.5rem; }
+  .find p { font-size: 1.125rem; }
   .button { padding: 0.7rem 1.2rem; }
   .pick h2 { font-size: 1.5rem; }
   .pick p { font-size: 1.125rem; }
