@@ -61,9 +61,10 @@ a:hover { text-decoration-thickness: 4px; }
 }
 .sign-line { display: block; margin-top: 0.4em; color: var(--yellow); }
 
-.header { background: #fff; }
+/* The header is the sign itself, so the logo needs no box of its own */
+.header { background: var(--red); color: #fff; }
 .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.75rem; }
-.header .sign { font-size: clamp(0.6rem, 6.3vw - 0.63rem, 0.9rem); }
+.header .sign { padding: 0.2em 0; font-size: clamp(0.6rem, 6.3vw - 0.63rem, 0.9rem); }
 .phone { white-space: nowrap; font-weight: 700; font-size: min(4.9vw, clamp(1.1rem, 0.85rem + 1.2vw, 1.9rem)); text-decoration: none; }
 .phone:hover { text-decoration: underline; }
 
@@ -133,6 +134,11 @@ a:hover { text-decoration-thickness: 4px; }
 .visit { background: var(--red); color: #fff; }
 .visit .wrap { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
 .visit img { width: 100%; max-width: 624px; }
+/* On the not-found page the two red bands meet, so a sign line separates them */
+.header + .visit { border-top: 3px solid var(--yellow); }
+.map { display: block; width: 100%; height: clamp(18rem, 32vw, 24rem); border: 0; background: var(--tan); }
+/* On a touch screen, swiping over the map scrolls the page instead of moving the map */
+@media (pointer: coarse) { .map { pointer-events: none; } }
 .visit-text p { margin-top: 1.25rem; font-size: clamp(1.1rem, 5.5vw, 1.35rem); line-height: 1.5; }
 .visit-text p:not(.credit) { white-space: nowrap; }
 .visit-text .credit { margin-top: 0.75rem; font-size: 1.05rem; }
