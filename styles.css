@@ -125,7 +125,6 @@ a:hover { text-decoration-thickness: 4px; }
 .order h2 { max-width: 14ch; font-size: clamp(2.4rem, 1.5rem + 3.6vw, 4.5rem); line-height: 1.05; }
 .order p { max-width: 36ch; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.45; }
 .swatches { display: grid; grid-template-columns: repeat(6, 1fr); max-width: 27rem; margin-top: 1.75rem; }
-.swatches + p { margin-top: 1.75rem; }
 .swatches li { aspect-ratio: 1; background: repeating-linear-gradient(45deg, rgb(255 255 255 / 0.1) 0 2px, transparent 2px 5px), var(--cloth); }
 .swatches li:nth-child(1) { --cloth: #46597c; }
 .swatches li:nth-child(2) { --cloth: #a99c8e; }
