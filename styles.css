@@ -33,8 +33,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 2px
 a:hover { text-decoration-thickness: 4px; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; box-shadow: 0 0 0 7px var(--blue); }
 
-.nowrap { white-space: nowrap; }
-
 .wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: var(--gutter); }
 .section { padding-block: var(--section); }
 
@@ -81,39 +79,51 @@ a:hover { text-decoration-thickness: 4px; }
 .button:hover { background: #fff; border-color: #fff; color: var(--blue); }
 .button-yellow { background: var(--yellow); border-color: var(--yellow); color: var(--blue); }
 
-.hero { background: var(--red); color: #fff; }
-.hero-text { padding: clamp(2.25rem, 1rem + 5vw, 5rem) var(--gutter); }
-.hero h1 { font-size: clamp(1.9rem, 0.3rem + 7.6vw, 4.5rem); line-height: 1.1; }
-.hero h1 span { display: block; }
-.hero p { margin-block: 1.5rem 0.75rem; font-size: 1.25rem; line-height: 1.45; }
-/* Featured products, ruled in yellow like the store sign */
-.featured { max-width: 34rem; margin-bottom: 2rem; border-bottom: 2px solid var(--yellow); }
-.featured li { border-top: 2px solid var(--yellow); }
-.featured a { display: block; padding-block: 0.7rem; font: 400 clamp(1.4rem, 1.1rem + 1.4vw, 2rem)/1.2 var(--display); text-decoration: none; }
-.featured a:hover { color: var(--yellow); }
-.hero-photo { width: 100%; height: clamp(16rem, 62vw, 34rem); object-fit: cover; object-position: 40% 100%; }
+.intro .wrap { display: grid; gap: 1.5rem clamp(2rem, 5vw, 5rem); padding-block: clamp(1.75rem, 1rem + 3vw, 3.5rem); }
+.intro h1 { font-size: clamp(2.1rem, 1.2rem + 4vw, 4.25rem); line-height: 1.05; }
+.intro p { margin-bottom: 1.25rem; font-size: 1.2rem; line-height: 1.5; }
+.intro .button { border-color: var(--blue); }
+.intro .button-yellow { border-color: var(--yellow); }
+.intro .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
-.facts { background: var(--blue); color: #fff; }
-.facts .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.35rem 1.5rem; padding-block: 1.25rem; font-weight: 600; }
+/* One bay per featured product, in the sign's colours */
+.bays { display: grid; }
+.bay { display: flex; flex-direction: column; justify-content: space-between; gap: 1.75rem; padding: 1.75rem var(--gutter); text-decoration: none; }
+.bay img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.bay-line { font: 400 clamp(1.9rem, 1.2rem + 2vw, 3rem)/1.08 var(--display); letter-spacing: -0.015em; }
+.bay-name { font-size: 1.2rem; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.bay:hover .bay-name { text-decoration-thickness: 4px; }
+.bay:focus-visible { outline-offset: -8px; box-shadow: none; }
+.bay-red { background: var(--red); color: #fff; }
+.bay-blue { background: var(--blue); color: #fff; }
+.bay-yellow { background: var(--yellow); color: var(--blue); }
+.bay-yellow:focus-visible { outline-color: var(--blue); }
 
-/* Two ways to buy */
-.ways { display: grid; gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
-.way h3 { margin-block: 1.25rem 0.4rem; }
-.way p, .specialty p { font-size: 1.2rem; line-height: 1.5; }
-.way-art { display: grid; place-items: center; padding: 2.25rem 1.5rem; background: var(--tan); }
-.special {
-  width: min(100%, 17rem);
-  padding: 1.5rem;
-  background: #fff;
-  border: 2px solid var(--blue);
-  outline: 1px solid var(--blue);
-  outline-offset: -8px;
-  text-align: center;
-  rotate: -3deg;
-}
-.special strong { display: block; padding-bottom: 0.9rem; font: 400 2.1rem/1 var(--display); color: var(--red); text-transform: uppercase; }
-.special span { display: block; padding-block: 0.55rem; border-top: 2px solid var(--tan); font-weight: 600; }
-.swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; width: min(100%, 20rem); }
+.product .wrap { display: grid; gap: 1.25rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
+.product + .product .wrap { padding-top: 0; }
+.product + .product { scroll-margin-top: 2rem; }
+.product-text p { font-size: 1.25rem; line-height: 1.5; }
+.product-text p + p { margin-top: 0.9rem; }
+.detail { margin-top: 0.75rem; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); background: var(--tan); }
+.detail h3 { margin-bottom: 1.25rem; font: 700 1.1rem/1.3 var(--body); letter-spacing: 0; }
+.detail li { font-size: 1.15rem; line-height: 1.4; }
+
+/* Firm to plush: the bar under each level gets thicker as the mattress gets softer */
+.scale { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.scale li { padding-bottom: 0.5rem; border-bottom: 4px solid var(--red); font: 400 clamp(1.35rem, 1.1rem + 1vw, 1.9rem)/1.2 var(--display); }
+.scale li:nth-child(2) { border-width: 9px; }
+.scale li:nth-child(3) { border-width: 15px; }
+.scale li:nth-child(4) { border-width: 22px; }
+
+.sizes, .motors { display: grid; gap: 1.25rem 2rem; }
+.sizes { grid-template-columns: repeat(3, auto); column-gap: 1rem; }
+.sizes strong { display: block; font: 400 clamp(1.9rem, 0.9rem + 4.5vw, 4.5rem)/1 var(--display); }
+.motors strong { display: block; margin-bottom: 0.25rem; font: 400 clamp(1.35rem, 1.1rem + 1vw, 1.9rem)/1.2 var(--display); }
+
+.store > img { width: 100%; height: clamp(15rem, 42vw, 38rem); object-fit: cover; object-position: 40% 75%; }
+.store .wrap { display: grid; gap: 1.75rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
+.store p { margin-top: 0.5rem; font-size: 1.2rem; line-height: 1.5; }
+.swatches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; margin-top: 1.25rem; }
 .swatches li { aspect-ratio: 1; background: repeating-linear-gradient(45deg, rgb(255 255 255 / 0.1) 0 2px, transparent 2px 5px), var(--cloth); }
 .swatches li:nth-child(1) { --cloth: #46597c; }
 .swatches li:nth-child(2) { --cloth: #a99c8e; }
@@ -122,35 +132,13 @@ a:hover { text-decoration-thickness: 4px; }
 .swatches li:nth-child(5) { --cloth: #1f6f7a; }
 .swatches li:nth-child(6) { --cloth: #96422f; }
 
-.stock { padding-top: 0; }
-.also-find { max-width: none; padding-top: 1.5rem; border-top: 3px solid var(--blue); font-weight: 600; }
-.specialties { margin-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
-.specialty { display: grid; gap: 0.5rem clamp(2rem, 5vw, 5rem); justify-items: start; padding-block: 1.5rem; border-top: 3px solid var(--blue); scroll-margin-top: 1.5rem; }
-.specialty-photo { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; padding: 1.5rem; background: var(--tan); text-align: center; }
-.specialty-facts li { padding-block: 0.35rem; font-weight: 600; }
-/* Placeholders for Roger's photos and facts: remove the class once filled in */
-.todo { outline: 2px dashed var(--red); outline-offset: 2px; color: var(--red); font-style: italic; }
-.specialty-facts .todo { outline: none; }
-/* Placeholders and the specialty call buttons are hidden for now. Delete these three rules to show them again. */
-.todo { display: none; }
-.specialty-facts:not(:has(li:not(.todo))) { display: none; }
-.specialty .button { display: none; }
-
-.reviews { background: var(--tan); }
-.rating { margin-top: 0.75rem; font-weight: 600; }
-.quotes { display: grid; gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
-.quote { margin: 0; padding-top: 1.25rem; border-top: 3px solid var(--blue); }
-.quote blockquote { margin: 0; color: var(--red); font: 400 clamp(1.5rem, 1.25rem + 1vw, 2rem)/1.2 var(--display); }
-.quote-long blockquote { color: var(--blue); font: 400 1.25rem/1.55 var(--body); }
-.quote figcaption { margin-top: 1rem; font-weight: 600; }
-.all-reviews { margin-top: 2rem; font-weight: 700; }
-
-.visit { background: var(--blue); color: #fff; }
 /* The storefront photo is only 624px wide, so it is never shown larger than that */
+.visit { background: var(--red); color: #fff; }
 .visit .wrap { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
 .visit img { width: 100%; max-width: 624px; }
-.visit-text p { margin-top: 1.25rem; font-size: 1.2rem; }
-.visit-text .actions { margin-top: 2rem; }
+.visit-text p { margin-top: 1.25rem; font-size: 1.2rem; line-height: 1.5; }
+.visit-text .credit { margin-top: 0.75rem; font-size: 1.05rem; }
+.visit-text .actions { margin-top: 1.75rem; }
 
 .footer .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.5rem 2rem; padding-block: 1.75rem; }
 .land { grid-column: 1 / -1; max-width: 60ch; margin-top: 0.75rem; padding-top: 1rem; border-top: 1px solid rgb(34 55 79 / 0.2); font-size: 0.95rem; }
@@ -158,22 +146,19 @@ a:hover { text-decoration-thickness: 4px; }
 .social:hover svg { opacity: 0.85; }
 
 @media (min-width: 48rem) {
-  .ways { grid-template-columns: 1fr 1fr; }
-  .way { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
-  .specialty { grid-template-columns: 1fr 1fr; }
-  .specialty > * { grid-column: 2; }
-  .specialty h3, .specialty-photo { grid-column: 1; }
-  .specialty h3 { grid-row: 1; }
-  .specialty-photo { grid-row: 2 / span 3; }
-  .visit .wrap { grid-template-columns: 1fr 1fr; align-items: center; }
+  .bays { grid-template-columns: repeat(3, 1fr); }
+  .bay { min-height: clamp(20rem, 32vw, 30rem); padding: clamp(1.5rem, 2.5vw, 2.5rem); }
+  .bay:first-child { padding-left: max(var(--gutter), calc((100vw - 84rem) / 2 + var(--gutter))); }
+  .product .wrap, .visit .wrap { grid-template-columns: 1fr 1fr; }
+  .detail { grid-column: 1 / -1; }
+  .scale { grid-template-columns: repeat(4, 1fr); }
+  .sizes, .motors { grid-template-columns: repeat(3, 1fr); }
+  .store .wrap { grid-template-columns: 1fr 1fr; }
+  .store h2 { grid-column: 1 / -1; }
+  .visit .wrap { align-items: center; }
 }
 
 @media (min-width: 60rem) {
-  .quotes { grid-template-columns: 3fr 2fr; grid-auto-flow: dense; }
-  .quote-long { grid-column: 1; }
-  .quote:not(.quote-long) { grid-column: 2; }
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .hero-text { align-self: center; padding-left: max(var(--gutter), calc((100vw - 84rem) / 2 + var(--gutter))); }
-  .hero h1 { font-size: clamp(2.4rem, 0.4rem + 3.7vw, 3.6rem); }
-  .hero-photo { height: 100%; min-height: min(40rem, 72vh); max-height: 50rem; }
+  .intro .wrap { grid-template-columns: 1fr auto; align-items: end; }
+  .intro h1 { max-width: 19ch; }
 }
