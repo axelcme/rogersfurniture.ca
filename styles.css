@@ -64,7 +64,7 @@ a:hover { text-decoration-thickness: 4px; }
 .header { background: #fff; }
 .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.75rem; }
 .header .sign { font-size: clamp(0.85rem, 0.8rem + 0.3vw, 1.05rem); }
-.phone { white-space: nowrap; font-weight: 700; font-size: clamp(1.05rem, 1rem + 0.4vw, 1.35rem); text-decoration: none; }
+.phone { white-space: nowrap; font-weight: 700; font-size: clamp(1.1rem, 0.85rem + 1.2vw, 1.9rem); text-decoration: none; }
 .phone:hover { text-decoration: underline; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
@@ -90,10 +90,10 @@ a:hover { text-decoration-thickness: 4px; }
   padding: 0.45em 0.5em 0.5em;
   background: var(--red);
   color: #fff;
-  font-size: clamp(1.8rem, 1.1rem + 4vw, 4.5rem);
+  font-size: min(12.4vw, 3.4rem);
   line-height: 1.02;
 }
-.find p { margin-bottom: 1.1rem; font-size: 1.2rem; line-height: 1.5; }
+.find p { margin-bottom: 1.1rem; font-size: 1.35rem; line-height: 1.5; }
 .find .button { border-color: var(--blue); }
 .find .button-yellow { border-color: var(--yellow); }
 .find .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
@@ -116,7 +116,7 @@ a:hover { text-decoration-thickness: 4px; }
 .picks a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 .picks a:focus-visible { outline-color: currentColor; outline-offset: -8px; box-shadow: none; }
 
-.kindness { background: var(--tan); }
+.stories { background: var(--tan); }
 .order .wrap { display: grid; gap: 1.5rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
 .order h2 { max-width: 13ch; font-size: clamp(2.4rem, 1.5rem + 3.6vw, 4.5rem); line-height: 1.05; }
 .order p { max-width: 36ch; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.45; }
@@ -135,24 +135,26 @@ a:hover { text-decoration-thickness: 4px; }
 .swatches li:nth-child(5) { --cloth: #1f6f7a; }
 .swatches li:nth-child(6) { --cloth: #96422f; }
 
-.story, .story blockquote { margin: 0; }
-.story.wrap { margin-inline: auto; }
-.story p { max-width: 46ch; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.5; }
-.story .lead { max-width: none; margin-bottom: 1.5rem; color: var(--red); font: 400 clamp(2.6rem, 1.4rem + 5.2vw, 6rem)/1.02 var(--display); letter-spacing: -0.02em; text-indent: -0.42em; text-wrap: balance; }
-.story figcaption { margin-top: 1.25rem; font-weight: 700; }
+.stories figure, .stories blockquote { margin: 0; }
+.stories figure { display: grid; gap: 1rem clamp(2rem, 5vw, 5rem); padding-block: clamp(2rem, 1.25rem + 2.5vw, 3.5rem); border-top: 3px solid var(--red); }
+.stories figure:first-child { padding-top: 0; border-top: 0; }
+.stories figure:last-child { padding-bottom: 0; }
+.stories h2 { color: var(--red); }
+.stories p { font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.45; }
+.stories figcaption { margin-top: 1rem; font-weight: 700; }
 
 .features { padding-block: var(--section); background: var(--blue); color: #fff; }
 .three { display: grid; gap: 2.25rem clamp(1.5rem, 3.5vw, 3.5rem); }
 .three h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); }
 .three > div { padding-top: 1.25rem; border-top: 3px solid var(--yellow); scroll-margin-top: 2rem; }
 .three img { width: 100%; aspect-ratio: 4 / 3; margin-bottom: 1.25rem; object-fit: cover; }
-.three p { margin-top: 0.75rem; font-size: 1.2rem; line-height: 1.5; }
+.three p { margin-top: 0.75rem; font-size: 1.35rem; line-height: 1.5; }
 
 /* The storefront photo is only 624px wide, so it is never shown larger than that */
 .visit { background: var(--red); color: #fff; }
 .visit .wrap { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
 .visit img { width: 100%; max-width: 624px; }
-.visit-text p { margin-top: 1.25rem; font-size: 1.2rem; line-height: 1.5; }
+.visit-text p { margin-top: 1.25rem; font-size: 1.35rem; line-height: 1.5; }
 .visit-text .credit { margin-top: 0.75rem; font-size: 1.05rem; }
 .visit-text .actions { margin-top: 1.75rem; }
 
@@ -162,11 +164,12 @@ a:hover { text-decoration-thickness: 4px; }
 .social:hover svg { opacity: 0.85; }
 
 @media (min-width: 48rem) {
+  .hero h1 { font-size: clamp(3.4rem, 1.2rem + 4.9vw, 5.5rem); }
   .picks { grid-auto-flow: column; grid-auto-columns: 1fr; }
   .picks a { min-height: 7rem; }
   .photos, .three { grid-template-columns: repeat(3, 1fr); }
   .photos img:first-child { grid-column: auto; }
-  .order .wrap { grid-template-columns: 1fr 1fr; align-items: center; }
+  .order .wrap, .stories figure { grid-template-columns: 1fr 1fr; align-items: center; }
   .find { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; }
   .find p { margin: 0; }
   .visit .wrap { grid-template-columns: 1fr 1fr; align-items: center; }
