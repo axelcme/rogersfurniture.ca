@@ -11,7 +11,7 @@
     </title>
     <meta
       name="description"
-      content="Sofas, tables, cabinets, bedroom furniture and mattresses in a showroom on Chaster Road in Duncan, BC. See our Pure Energy mattresses, cabinet beds and lift chairs. Open seven days a week."
+      content="A big furniture and mattress showroom on Chaster Road in Duncan, BC. Take it home today or have it made your way. Open seven days a week."
     />
     <meta
       property="og:title"
@@ -19,7 +19,7 @@
     />
     <meta
       property="og:description"
-      content="Furniture for the whole house, in Duncan."
+      content="A big showroom in a small town."
     />
     <meta
       property="og:image"
@@ -32,7 +32,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&amp;family=Suez+One&amp;display=swap"
     />
-    <link rel="stylesheet" href="styles.css?v=2026-12-23d" />
+    <link rel="stylesheet" href="styles.css?v=2026-12-23e" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -90,13 +90,26 @@
     </header>
 
     <main id="main">
-      <section class="intro">
+      <section class="hero">
+        <img
+          src="img/showroom-1200.webp"
+          srcset="
+            img/showroom-700.webp   700w,
+            img/showroom-1200.webp 1200w,
+            img/showroom-2000.webp 2000w
+          "
+          sizes="(min-width: 48rem) 100vw, 180vw"
+          width="1200"
+          height="675"
+          fetchpriority="high"
+          alt="The showroom, with rows of sofas, armchairs, tables and lamps running to the back wall"
+        />
         <div class="wrap">
-          <h1>Furniture for the whole house, in Duncan</h1>
-          <div>
+          <h1>A big showroom in a small town</h1>
+          <div class="find">
             <p>
-              503-5301 Chaster Rd<br />Monday to Saturday, 10 to 5<br />Sunday, 12
-              to 4
+              503-5301 Chaster Rd, Duncan<br />Monday to Saturday, 10 to 5<br />Sunday,
+              12 to 4
             </p>
             <div class="actions">
               <a
@@ -110,136 +123,87 @@
         </div>
       </section>
 
-      <img
-        class="showroom"
-        src="img/showroom-1200.webp"
-        srcset="
-          img/showroom-700.webp   700w,
-          img/showroom-1200.webp 1200w,
-          img/showroom-2000.webp 2000w
-        "
-        sizes="(min-width: 60rem) 100vw, 135vw"
-        width="1200"
-        height="675"
-        fetchpriority="high"
-        alt="The showroom floor, with rows of sofas, loveseats, lamps and tables"
-      />
-
-      <!-- When there is a real photo of a product, put it first inside its link: <img src="img/..." alt=""> -->
-      <nav class="bays" aria-label="Featured products">
-        <a class="bay bay-red" href="#mattresses">
-          <span class="bay-line">A latex mattress, firm or plush.</span>
-          <span class="bay-name">Pure Energy mattresses</span>
-        </a>
-        <a class="bay bay-blue" href="#cabinet-beds">
-          <span class="bay-line">A guest bed without the guest room.</span>
-          <span class="bay-name">Cabinet beds</span>
-        </a>
-        <a class="bay bay-yellow" href="#lift-chairs">
-          <span class="bay-line">A chair that helps you stand up.</span>
-          <span class="bay-name">Lift chairs</span>
-        </a>
+      <nav class="trip" aria-label="Worth the trip">
+        <div class="wrap">
+          <span>Worth the trip:</span>
+          <a href="#mattresses">Pure Energy mattresses</a>
+          <a href="#cabinet-beds">Cabinet beds</a>
+          <a href="#lift-chairs">Lift chairs</a>
+        </div>
       </nav>
 
       <section class="section">
         <div class="wrap">
-          <h2>What’s in the showroom</h2>
-          <div class="rooms">
-            <div>
-              <h3>Living room</h3>
-              <ul>
-                <li>Sofas and sectionals</li>
-                <li>Loveseats and armchairs</li>
-                <li>Recliners and lift chairs</li>
-                <li>Coffee and end tables</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Dining room</h3>
-              <ul>
-                <li>Tables</li>
-                <li>Chairs</li>
-                <li>Cabinets</li>
-              </ul>
-            </div>
-            <div>
-              <h3>Bedroom</h3>
-              <ul>
-                <li>Beds and dressers</li>
-                <li>Mattresses</li>
-                <li>Cabinet beds</li>
-              </ul>
-            </div>
+          <h2>Some things you can’t tell from a screen</h2>
+          <div class="see">
+            <figure>
+              <img src="img/sofa.webp" width="568" height="426" loading="lazy" alt="The seat cushions of a grey three-seat sofa with a leaf-print pillow" />
+              <figcaption>How deep the sofa sits.</figcaption>
+            </figure>
+            <figure>
+              <img src="img/table.webp" width="490" height="367" loading="lazy" alt="A dark wood coffee table with a red vase, in front of a leather sofa" />
+              <figcaption>How the table feels under your hand.</figcaption>
+            </figure>
+            <figure>
+              <img src="img/fabric.webp" width="530" height="397" loading="lazy" alt="The rolled arm and woven grey fabric of an armchair" />
+              <figcaption>Whether that grey is the right grey.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
-      <section class="section buy">
-        <div class="wrap">
+      <section class="choose">
+        <div class="found">
+          <h2>Found the one? Take it home today.</h2>
+          <p>If it’s in stock, it’s ready when you are.</p>
+        </div>
+        <div class="nearly">
+          <ul class="swatches" aria-hidden="true">
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+            <li></li>
+          </ul>
           <div>
-            <h2>Take it home today</h2>
-            <p>Found one you like? If it’s in stock, it can go home with you.</p>
-          </div>
-          <div>
-            <h2>Made your way</h2>
+            <h2>Nearly the one? Have it made your way.</h2>
             <p>
-              Or order it in the size and fabric you want, for the living room,
-              dining room or bedroom. Many of our custom sofas are built
-              in&nbsp;BC.
+              We can order it in another size or fabric, for any room in the
+              house. Many of our custom sofas are built in&nbsp;BC.
             </p>
-            <ul class="swatches" aria-hidden="true">
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-              <li></li>
-            </ul>
           </div>
         </div>
       </section>
 
       <section class="section">
-        <div class="wrap">
-          <h2>In the spotlight</h2>
-          <div class="spotlights">
-            <div id="mattresses" class="spot-red">
+        <div class="wrap worth">
+          <h2>Three worth the trip</h2>
+          <!-- When there is a real photo of one of these, put it first inside its <div> -->
+          <div class="three">
+            <div id="mattresses">
               <h3>Pure Energy mattresses</h3>
-              <p>Talalay latex, made in Canada, in three models.</p>
-              <ul>
-                <li>Firm, medium-firm, medium-plush or plush, depending on the model</li>
-                <li>Twin, double, queen and king</li>
-                <li>Works with an adjustable base</li>
-                <li>15 to 25 year warranty, with the first 10 covered in full</li>
-              </ul>
+              <p>
+                Talalay latex, made in Canada, from firm to plush. The warranty
+                runs 15 to 25 years depending on the model, with the first 10
+                covered in full.
+              </p>
             </div>
-            <div id="cabinet-beds" class="spot-blue">
+            <div id="cabinet-beds">
               <h3>Cabinet beds</h3>
               <p>
-                Closed, it’s a wooden cabinet. Open, it’s a bed with a real
-                mattress. Nothing gets bolted to the wall the way a Murphy bed
-                does.
+                A wooden cabinet until company comes, then a bed with a real
+                mattress. Made in BC. A queen closes to 25 inches deep, and
+                nothing gets bolted to the wall.
               </p>
-              <ul>
-                <li>Made in BC</li>
-                <li>Twin, double and queen</li>
-                <li>A closed queen is 66½″ wide, 25″ deep and 42½″ high</li>
-                <li>15 stains, or painted</li>
-              </ul>
             </div>
-            <div id="lift-chairs" class="spot-yellow">
+            <div id="lift-chairs">
               <h3>Lift chairs</h3>
               <p>
-                Press a button and the chair tips forward to help you to your
-                feet. The rest of the time it’s a recliner.
+                A recliner that tips forward to help you to your feet. From Best
+                Home Furnishings, in fabric, leather or vinyl. The three-motor
+                chairs lie flat.
               </p>
-              <ul>
-                <li>From Best Home Furnishings</li>
-                <li>One motor reclines and lifts</li>
-                <li>Two motors add zero gravity</li>
-                <li>Three motors also lie flat</li>
-                <li>Fabric, leather or vinyl</li>
-              </ul>
             </div>
           </div>
         </div>
