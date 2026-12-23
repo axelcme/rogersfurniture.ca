@@ -5,13 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- Stops iPhones turning other numbers into call links; the tel: links still dial -->
     <meta name="format-detection" content="telephone=no" />
-    <title>
-      Roger’s Furniture &amp; Mattress | Furniture and mattress store in Duncan,
-      BC
-    </title>
+    <title>Roger’s Furniture &amp; Mattress | Furniture Store in Duncan, BC</title>
     <meta
       name="description"
-      content="Furniture and mattresses in Duncan, BC: sofas, lift chairs, latex mattresses and cabinet beds, in the showroom or made to order. Open Monday to Saturday."
+      content="Sofas, lift chairs, cabinet beds and latex mattresses in Duncan, in the Cowichan Valley. In the showroom or made to order. Monday to Saturday, 10 to 5."
     />
     <meta
       property="og:title"
@@ -19,53 +16,79 @@
     />
     <meta
       property="og:description"
-      content="Furniture that fits you. Roger’s Furniture &amp; Mattress, Duncan, BC."
+      content="Furniture that fits you. Sofas, lift chairs, cabinet beds and mattresses in the Cowichan Valley."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rogersfurniture.ca/" />
+    <meta property="og:site_name" content="Roger’s Furniture &amp; Mattress" />
+    <meta property="og:locale" content="en_CA" />
     <meta
       property="og:image"
       content="https://rogersfurniture.ca/img/share.jpg"
     />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta property="og:image:alt" content="Sofas, chairs and tables in the Roger’s Furniture &amp; Mattress showroom" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="canonical" href="https://rogersfurniture.ca/" />
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&amp;family=Suez+One&amp;display=swap"
-    />
-    <link rel="stylesheet" href="styles.css?v=2026-12-24h" />
+    <link rel="preload" href="fonts/suez-one.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=2026-12-24i" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "FurnitureStore",
-        "name": "Roger's Furniture & Mattress",
-        "legalName": "Rogers Furniture and Mattress Ltd.",
-        "url": "https://rogersfurniture.ca/",
-        "image": "https://rogersfurniture.ca/img/share.jpg",
-        "telephone": "+1-250-597-8760",
-        "sameAs": "https://www.facebook.com/rogersfurnituremattress/",
-        "areaServed": ["Duncan", "Cowichan Valley", "Victoria", "Nanaimo"],
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "5301 Chaster Rd, Unit 503",
-          "addressLocality": "Duncan",
-          "addressRegion": "BC",
-          "postalCode": "V9L 5J2",
-          "addressCountry": "CA"
-        },
-        "openingHoursSpecification": [
+        "@graph": [
           {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday"
+            "@type": "WebSite",
+            "name": "Roger's Furniture & Mattress",
+            "alternateName": "Rogers Furniture",
+            "url": "https://rogersfurniture.ca/"
+          },
+          {
+            "@type": "FurnitureStore",
+            "name": "Roger's Furniture & Mattress",
+            "legalName": "Rogers Furniture and Mattress Ltd.",
+            "url": "https://rogersfurniture.ca/",
+            "image": "https://rogersfurniture.ca/img/share.jpg",
+            "telephone": "+1-250-597-8760",
+            "sameAs": "https://www.facebook.com/rogersfurnituremattress/",
+            "areaServed": [
+              "Duncan",
+              "Cowichan Valley"
             ],
-            "opens": "10:00",
-            "closes": "17:00"
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "5301 Chaster Rd, Unit 503",
+              "addressLocality": "Duncan",
+              "addressRegion": "BC",
+              "postalCode": "V9L 5J2",
+              "addressCountry": "CA"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday"
+                ],
+                "opens": "10:00",
+                "closes": "17:00"
+              }
+            ],
+            "@id": "https://rogersfurniture.ca/#store",
+            "alternateName": "Rogers Furniture",
+            "description": "Furniture and mattress store in Duncan, BC: sofas, lift chairs, cabinet beds and latex mattresses, in the showroom or made to order.",
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 48.7658175,
+              "longitude": -123.6932118
+            },
+            "hasMap": "https://maps.google.com/?cid=15334762795691550429"
           }
         ]
       }
@@ -76,7 +99,7 @@
 
     <header class="header">
       <div class="wrap">
-        <a class="sign" href="index.html">
+        <a class="sign" href="/">
           <span class="sign-name">Roger’s</span>
           <span class="sign-line">Furniture &amp; Mattress</span>
         </a>
@@ -91,13 +114,14 @@
           srcset="
             img/showroom-700.webp   700w,
             img/showroom-1200.webp 1200w,
+            img/showroom-1750.webp 1750w,
             img/showroom-2000.webp 2000w
           "
-          sizes="(min-width: 48rem) 100vw, 180vw"
+          sizes="max(100vw, 36rem)"
           width="1200"
           height="675"
           fetchpriority="high"
-          alt="The showroom, with rows of sofas, armchairs, tables and lamps running to the back wall"
+          alt="The Roger’s Furniture &amp; Mattress showroom in Duncan, with rows of sofas, armchairs, tables and lamps"
         />
         <div class="wrap">
           <h1>Furniture that fits&nbsp;you.</h1>
@@ -127,21 +151,21 @@
       <!-- Current features: this is the only part to change. To swap one, replace its photo in img/ and edit its name, line and link. Delete an <img> to show a tile without a photo. -->
       <section class="picks" aria-label="Featured">
         <a class="pick" href="https://www.pureenergysleep.ca/mattresses/" target="_blank" rel="noopener">
-          <img src="img/mattress.webp" width="1000" height="774" alt="A Pure Energy mattress on a wooden bed frame" style="object-position: 50% 62%" />
+          <img src="img/mattress.webp" width="1000" height="774" alt="A Pure Energy latex mattress on a wooden bed frame" loading="lazy" style="object-position: 50% 62%" />
           <div>
             <h2>Pure Energy mattresses <span class="new-tab" role="img" aria-label="(opens in a new tab)">↗</span></h2>
             <p>Firm, plush or in between. Talalay latex, made in Canada.</p>
           </div>
         </a>
         <a class="pick" href="https://cabinetbedcanada.com/" target="_blank" rel="noopener">
-          <img src="img/cabinet-bed.webp" width="1000" height="584" alt="A white cabinet bed, open and made up with pillows and a blanket" style="object-position: 65% 40%" />
+          <img src="img/cabinet-bed.webp" width="1000" height="584" alt="A white cabinet bed, open and made up with pillows and a blanket" loading="lazy" style="object-position: 65% 40%" />
           <div>
             <h2>Cabinet beds <span class="new-tab" role="img" aria-label="(opens in a new tab)">↗</span></h2>
             <p>Room for family to stay, without giving up a&nbsp;room.</p>
           </div>
         </a>
         <a class="pick" href="https://www.besthf.com/best/Furniture/Performance-Collections/Uplifting-Comfort" target="_blank" rel="noopener">
-          <img src="img/lift-chair.webp" width="970" height="972" alt="A woman sitting in a lift chair that has raised and tipped forward" style="object-position: 45% 15%" />
+          <img src="img/lift-chair.webp" width="970" height="972" alt="A woman sitting in a lift chair that has raised and tipped forward" loading="lazy" style="object-position: 45% 15%" />
           <div>
             <h2>Lift chairs <span class="new-tab" role="img" aria-label="(opens in a new tab)">↗</span></h2>
             <p>Tips forward to help you to your feet.</p>
