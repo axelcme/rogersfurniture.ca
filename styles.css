@@ -98,11 +98,23 @@ a:hover { text-decoration-thickness: 4px; }
 .find .button-yellow { border-color: var(--yellow); }
 .find .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
-.trip { background: var(--blue); color: #fff; font-size: 1.15rem; }
-.trip .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 2.25rem; padding-block: 1rem; }
-.trip a { padding-block: 0.35rem; font-weight: 700; }
-.trip span { padding-block: 0.35rem; }
-.trip .flyer { margin-block: 0.4rem; padding-block: 0.7rem; }
+.picks { display: grid; }
+.picks a {
+  display: grid;
+  place-items: center;
+  min-height: 4.5rem;
+  padding: 1rem;
+  background: var(--blue);
+  color: #fff;
+  font: 400 clamp(1.35rem, 1rem + 1.1vw, 1.9rem)/1.15 var(--display);
+  text-align: center;
+  text-decoration: none;
+}
+.picks a:nth-of-type(2) { background: var(--red); }
+.picks a:nth-of-type(3) { background: var(--yellow); color: var(--blue); }
+.picks .flyer { background: var(--tan); color: var(--blue); }
+.picks a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.picks a:focus-visible { outline-color: currentColor; outline-offset: -8px; box-shadow: none; }
 
 .section h2 { max-width: 18ch; }
 .see { display: grid; gap: 2rem clamp(1rem, 2vw, 2rem); margin-top: clamp(1.5rem, 1rem + 2vw, 3rem); }
@@ -135,8 +147,9 @@ a:hover { text-decoration-thickness: 4px; }
 .more { display: grid; gap: 2rem; align-content: end; }
 .more figure { padding-top: 1.25rem; border-top: 3px solid var(--yellow); }
 
-.spotlight { padding-block: var(--section); background: var(--blue); color: #fff; }
-.three { display: grid; gap: 2.25rem clamp(1.5rem, 3.5vw, 3.5rem); margin-top: clamp(1.5rem, 1rem + 2vw, 3rem); }
+.features { padding-block: var(--section); background: var(--blue); color: #fff; }
+.three { display: grid; gap: 2.25rem clamp(1.5rem, 3.5vw, 3.5rem); }
+.three h2 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); }
 .three > div { padding-top: 1.25rem; border-top: 3px solid var(--yellow); scroll-margin-top: 2rem; }
 .three img { width: 100%; aspect-ratio: 4 / 3; margin-bottom: 1.25rem; object-fit: cover; }
 .three p { margin-top: 0.75rem; font-size: 1.2rem; line-height: 1.5; }
@@ -155,6 +168,8 @@ a:hover { text-decoration-thickness: 4px; }
 .social:hover svg { opacity: 0.85; }
 
 @media (min-width: 48rem) {
+  .picks { grid-auto-flow: column; grid-auto-columns: 1fr; }
+  .picks a { min-height: 7rem; }
   .see, .three { grid-template-columns: repeat(3, 1fr); }
   .service { grid-template-columns: 3fr 2fr; }
   .order .wrap, .today .wrap { grid-template-columns: 1fr 1fr; align-items: center; }
@@ -165,7 +180,6 @@ a:hover { text-decoration-thickness: 4px; }
 
 @media (min-width: 60rem) {
   .hero .wrap { grid-template-columns: auto 1fr; }
-  .trip .flyer { margin-left: auto; }
   .hero h1 { margin-top: clamp(-9rem, -10vw, -6rem); }
   .find { display: block; padding-top: 1.75rem; }
   .find p { margin-bottom: 1.1rem; }
