@@ -21,7 +21,6 @@ body {
 }
 
 img { display: block; max-width: 100%; height: auto; }
-[hidden] { display: none !important; }
 h1, h2, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
 
@@ -93,7 +92,7 @@ a:hover { text-decoration-thickness: 4px; }
   line-height: 1.02;
 }
 .find p { margin-bottom: 1.1rem; font-size: 1.35rem; line-height: 1.5; }
-.find .button { border-color: var(--blue); }
+.find .button { flex: 1 0 auto; border-color: var(--blue); text-align: center; }
 .find .button-yellow { border-color: var(--yellow); }
 .find .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
@@ -107,19 +106,6 @@ a:hover { text-decoration-thickness: 4px; }
 .pick:has(img) { grid-template-columns: 42% 1fr; }
 .pick:has(img) > div { align-self: center; }
 .pick img { width: 100%; height: 100%; min-height: 10rem; object-fit: cover; }
-.flyer {
-  display: grid;
-  place-items: center;
-  min-height: 4.5rem;
-  padding: 1rem;
-  background: var(--tan);
-  color: var(--blue);
-  font: 400 clamp(1.35rem, 1rem + 1.1vw, 1.9rem)/1.15 var(--display);
-  text-decoration: none;
-}
-.flyer:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
-.flyer:focus-visible { outline-color: currentColor; outline-offset: -8px; box-shadow: none; }
-
 .stories { background: var(--tan); }
 .order .wrap { display: grid; gap: 1.5rem clamp(2rem, 5vw, 5rem); padding-block: var(--section); }
 .order h2 { max-width: 14ch; font-size: clamp(2.4rem, 1.5rem + 3.6vw, 4.5rem); line-height: 1.05; }
@@ -160,10 +146,10 @@ a:hover { text-decoration-thickness: 4px; }
   .pick:has(img) { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
   .pick:has(img) > div { align-self: start; }
   .pick img { height: auto; min-height: 0; aspect-ratio: 7 / 5; }
-  .flyer { grid-column: 1 / -1; }
   .order .wrap, .stories figure { grid-template-columns: 1fr 1fr; align-items: center; }
   .find { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; }
   .find p { margin: 0; }
+  .find .button { flex: none; }
   .visit .wrap { grid-template-columns: 1fr 1fr; align-items: center; }
 }
 
