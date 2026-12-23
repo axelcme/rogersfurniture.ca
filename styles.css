@@ -111,16 +111,15 @@ a:hover { text-decoration-thickness: 4px; }
 .pick:has(img) > div { align-self: center; }
 .pick img { width: 100%; height: 100%; min-height: 10rem; object-fit: cover; }
 .stories { background: var(--tan); }
-.order h2 { padding-block: var(--section) calc(var(--section) * 0.7); font-size: clamp(2rem, 1.5rem + 2.4vw, 2.75rem); line-height: 1.15; }
+.order h2 { padding-block: var(--section) 1.75rem; font-size: clamp(2rem, 1.5rem + 2.4vw, 2.75rem); line-height: 1.15; }
 .order h2 span { display: block; color: var(--red); }
-.swatches { display: grid; grid-template-columns: repeat(6, 1fr); }
-.swatches li { height: clamp(4.5rem, 10vw, 9rem); background: repeating-linear-gradient(45deg, rgb(255 255 255 / 0.1) 0 2px, transparent 2px 5px), var(--cloth); }
-.swatches li:nth-child(1) { --cloth: #46597c; }
-.swatches li:nth-child(2) { --cloth: #a99c8e; }
-.swatches li:nth-child(3) { --cloth: #96422f; }
-.swatches li:nth-child(4) { --cloth: #8c8f86; }
-.swatches li:nth-child(5) { --cloth: #3b302b; }
-.swatches li:nth-child(6) { --cloth: #1f6f7a; }
+/* Fabric samples with a tape measure across them, both running off the right edge of the page */
+.samples { --edge: max(var(--gutter), (100vw - 72rem) / 2 + var(--gutter)); --sample: clamp(7.5rem, 15vw, 11.5rem); overflow: hidden; padding: 0.5rem 0 var(--section) var(--edge); }
+.swatches { display: flex; }
+.swatches img { flex: none; width: var(--sample); margin-right: calc(var(--sample) * -0.06); filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.3)); }
+.swatches img:nth-child(odd) { transform: rotate(-1.5deg); }
+.swatches img:nth-child(even) { transform: translateY(3%) rotate(2deg); }
+.tape { position: relative; height: calc(var(--sample) * 0.27); margin-top: calc(var(--sample) * -0.36); background: url("img/tape.svg") 0 0 / auto 100% no-repeat; filter: drop-shadow(0 3px 3px rgb(0 0 0 / 0.35)); }
 
 .stories figure, .stories blockquote { margin: 0; }
 .stories figure { display: grid; gap: 1rem clamp(2rem, 5vw, 5rem); padding-block: clamp(2rem, 1.25rem + 2.5vw, 3.5rem); border-top: 3px solid var(--red); }
