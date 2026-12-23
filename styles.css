@@ -49,21 +49,22 @@ a:hover { text-decoration-thickness: 4px; }
   line-height: 1;
   text-align: center;
   text-decoration: none;
+  white-space: nowrap;
 }
 .sign-name {
   display: block;
-  padding-block: 0.18em 0.14em;
-  border-block: 0.06em solid var(--yellow);
-  font-size: 1.75em;
-  letter-spacing: 0.03em;
+  padding-block: 0.14em 0.1em;
+  border-block: 0.045em solid var(--yellow);
+  font-size: 2.45em;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 .sign-line { display: block; margin-top: 0.4em; color: var(--yellow); }
 
 .header { background: #fff; }
 .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.75rem; }
-.header .sign { font-size: clamp(0.85rem, 0.8rem + 0.3vw, 1.05rem); }
-.phone { white-space: nowrap; font-weight: 700; font-size: clamp(1.1rem, 0.85rem + 1.2vw, 1.9rem); text-decoration: none; }
+.header .sign { font-size: clamp(0.6rem, 6.3vw - 0.63rem, 0.9rem); }
+.phone { white-space: nowrap; font-weight: 700; font-size: min(4.9vw, clamp(1.1rem, 0.85rem + 1.2vw, 1.9rem)); text-decoration: none; }
 .phone:hover { text-decoration: underline; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
@@ -98,7 +99,9 @@ a:hover { text-decoration-thickness: 4px; }
 .find .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
 .picks { display: grid; }
-.pick { display: grid; background: var(--blue); color: #fff; }
+.pick { display: grid; background: var(--blue); color: #fff; text-decoration: none; }
+.pick:hover h2, .pick:focus-visible h2 { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.15em; }
+.new-tab { font-family: var(--body, sans-serif); font-size: 0.8em; }
 .pick:nth-of-type(2) { background: var(--red); }
 .pick:nth-of-type(3) { background: var(--yellow); color: var(--blue); }
 .pick > div { padding: 1.5rem clamp(1rem, 2.5vw, 2.5rem) 1.75rem; }
@@ -160,7 +163,6 @@ a:hover { text-decoration-thickness: 4px; }
 @media (min-width: 60rem) {
   :root { --section: 4rem; }
   .wrap { max-width: 72rem; }
-  .header .sign { font-size: 0.9rem; }
   .phone { font-size: 1.4rem; }
   .hero > img { height: clamp(20rem, min(34vw, 48vh), 34rem); object-position: 30% 40%; }
   .hero h1 { margin-top: -5rem; font-size: 3.5rem; }
