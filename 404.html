@@ -1,8 +1,11 @@
 <!DOCTYPE html>
 <html lang="en-CA">
-  <!-- GitHub Pages shows this for any address that doesn't exist, at any depth, so every link here starts with "/". -->
+  <!-- GitHub Pages shows this for any address that doesn't exist, at any depth, so every link here starts with "/". It sends visitors to the home page; the page itself shows only when scripts are off. The 404 status stays, so search engines still drop old addresses. -->
   <head>
     <meta charset="utf-8" />
+    <script>
+      location.replace("/");
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Page not found | Roger’s Furniture &amp; Mattress, Duncan BC</title>
     <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
