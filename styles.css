@@ -21,6 +21,7 @@ body {
 }
 
 img { display: block; max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
 h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
 ul { list-style: none; }
 
@@ -98,9 +99,10 @@ a:hover { text-decoration-thickness: 4px; }
 .find .button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
 .trip { background: var(--blue); color: #fff; font-size: 1.15rem; }
-.trip .wrap { display: flex; flex-wrap: wrap; gap: 0.25rem 2.25rem; padding-block: 1rem; }
+.trip .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 2.25rem; padding-block: 1rem; }
 .trip a { padding-block: 0.35rem; font-weight: 700; }
 .trip span { padding-block: 0.35rem; }
+.trip .flyer { margin-block: 0.4rem; padding-block: 0.7rem; }
 
 .section h2 { max-width: 18ch; }
 .see { display: grid; gap: 2rem clamp(1rem, 2vw, 2rem); margin-top: clamp(1.5rem, 1rem + 2vw, 3rem); }
@@ -154,6 +156,7 @@ a:hover { text-decoration-thickness: 4px; }
 
 @media (min-width: 60rem) {
   .hero .wrap { grid-template-columns: auto 1fr; }
+  .trip .flyer { margin-left: auto; }
   .hero h1 { margin-top: clamp(-9rem, -10vw, -6rem); }
   .find { display: block; padding-top: 1.75rem; }
   .find p { margin-bottom: 1.1rem; }
