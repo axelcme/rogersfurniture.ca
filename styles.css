@@ -159,6 +159,22 @@ a:hover { text-decoration-thickness: 4px; }
 .social { display: inline-grid; place-items: center; width: 44px; height: 44px; margin: -6px; flex: none; border-radius: 50%; }
 .social:hover svg { opacity: 0.85; }
 
+/* Lift chair page */
+.lead { background: var(--yellow); }
+.lead .wrap { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; padding-block: var(--section); }
+.lead h1 { font-size: clamp(2.6rem, 1.5rem + 4vw, 4.5rem); }
+.lead p { margin-block: 1rem 1.5rem; font-size: 1.3rem; }
+.lead .button-yellow { background: var(--blue); border-color: var(--blue); color: #fff; }
+.lead img { width: 100%; max-width: 30rem; justify-self: center; }
+.choose h2, .tax h2 { font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.5rem); margin-bottom: 0.75rem; }
+.choose p + h2 { margin-top: 2.5rem; }
+.choose dl { margin: 0 0 1.5rem; max-width: 52ch; }
+.choose dl div { display: grid; grid-template-columns: 5rem 1fr; padding-block: 0.6rem; border-top: 1px solid var(--tan); }
+.choose dt { font-weight: 700; }
+.choose dd { margin: 0; }
+.tax { background: var(--tan); }
+.tax p + p { margin-top: 1rem; }
+
 @media (min-width: 48rem) {
   .hero h1 { font-size: clamp(3.4rem, 1.2rem + 4.9vw, 5.5rem); }
   .picks { grid-template-columns: repeat(3, 1fr); }
@@ -191,4 +207,7 @@ a:hover { text-decoration-thickness: 4px; }
   .stories figure { padding-block: 2rem; }
   .stories p { font-size: 1.25rem; }
   .visit img { max-width: 30rem; }
+}
+@media (min-width: 48rem) {
+  .lead .wrap { grid-template-columns: 1fr 1fr; }
 }
