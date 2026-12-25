@@ -170,6 +170,7 @@ a:hover { text-decoration-thickness: 4px; }
 .choose p + h2 { margin-top: 2.5rem; }
 .choose dl { margin: 0 0 1.5rem; max-width: 52ch; }
 .choose dl div { display: grid; grid-template-columns: 5rem 1fr; padding-block: 0.6rem; border-top: 1px solid var(--tan); }
+.choose dl.wide div { grid-template-columns: 6rem 1fr; }
 .choose dt { font-weight: 700; }
 .choose dd { margin: 0; }
 .tax { background: var(--tan); }
